@@ -1,6 +1,6 @@
 # KOReader for the Kompakt
 
-[KOReader](https://github.com/koreader/koreader) is the best reader there is for an E Ink phone, but it was drawn for Kindles and Kobos: small grey type, tight rows and small icons, which on the Kompakt's 4.3" screen are hard to read and hard to hit. This is one small patch that makes KOReader's menus, lists and dialogs read like the Kompakt's own apps.
+[KOReader](https://github.com/koreader/koreader) is the best reader there is for an E Ink phone, but it was drawn for Kindles and Kobos: small gray type, tight rows and small icons, which on the Kompakt's 4.3" screen are hard to read and hard to hit. This is one small patch that makes KOReader's menus, lists and dialogs read like the Kompakt's own apps.
 
 ![The reading menu, as it is and with the patch](screenshots/menu.png)
 
@@ -10,7 +10,7 @@
 - All interface type a size larger: menus, lists, dialogs, the status bar and the settings panel.
 - Icons a size larger, in the menu bars, title bars and the settings panel.
 - Taller rows in the top menu, and taller buttons in dialogs.
-- Lines and switches in **black**. KOReader draws them grey, and grey on this screen is dithered into a faint speckle.
+- Lines and switches in **black**. KOReader draws them gray, and gray on this screen is dithered into a faint speckle.
 - Dialogs with a firmer edge.
 - File sizes and counts at the right of list rows in Lato too, instead of a typewriter font.
 - An option to show books by title alone, without the file type or size: File browser → Settings → Classic mode settings (or Mosaic and detailed list settings) → Hide file size and extension. Off until ticked; it works in the classic list and the detailed list with covers, where the reading progress and the "new" mark stay, and folders keep their counts. Idea from a Mudita forum reader.
@@ -47,6 +47,6 @@ If nothing changes, the file browser's Tools → More tools → Patch management
 
 Delete `koreader/patches/2-kompakt-look.lua` and restart KOReader. The two fonts can stay or go.
 
-## Licence
+## License
 
 The patch is GPL-3.0-only. Lato is by Łukasz Dziedzic, under the SIL Open Font License 1.1, included as `koreader/fonts/OFL.txt`.
